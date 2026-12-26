@@ -1,0 +1,14 @@
+# 依赖与运行产物（Render 会自动 npm install，不需要上传）
+node_modules/
+logs/
+logs_srv.log
+logs_srv_err.log
+
+# 本地临时排查脚本
+net/_*.js
+_dbg_*.js
+*.log
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
