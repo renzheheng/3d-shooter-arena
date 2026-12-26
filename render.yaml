@@ -1,0 +1,15 @@
+# Render Blueprint：连接仓库后可以直接一键创建这个 Web Service
+# 免费档 plan: free；想 24 小时不休眠改成 starter（约 $7/月）
+services:
+  - type: web
+    name: 3d-shooter-arena
+    runtime: node
+    plan: free
+    region: singapore          # 离国内最近；没有该区域就删掉这行用默认
+    buildCommand: npm install
+    startCommand: node net/server.js
+    healthCheckPath: /status
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.23.2
