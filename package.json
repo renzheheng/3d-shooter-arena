@@ -1,0 +1,15 @@
+{
+  "name": "3d-shooter-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D 竞技射击 · 服务端权威联机（Node + ws + Three.js 渲染客户端）",
+  "scripts": {
+    "start": "node net/server.js"
+  },
+  "engines": {
+    "node": ">=20 <23"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
